@@ -11,14 +11,14 @@ Everything listed below is temporary. Swap in your own copy and photographs befo
 | `lib/site.ts` → `tagline`, `intro`, `about` | Sample biography | Your introduction |
 | `lib/site.ts` → `pricing` | Sample packages & RMB prices | Your packages and rates |
 
-The email appears in the header (mobile), hero CTA, pricing inquire buttons, contact section, and footer — all driven from `site.email`.
+The email appears in the header, hero CTA, pricing inquire buttons, contact section, and footer — all driven from `site.email`.
 
 ## Images
 
 | File | Used on | Suggested replacement |
 | --- | --- | --- |
 | `public/images/hero.jpg` | Full-bleed hero | Signature image that represents your voice |
-| `public/images/about.jpg` | Introduction portrait | A portrait of you (or a quiet self-referential frame) |
+| `public/images/about.jpg` | Introduction (currently a film camera and instant photos on a map) | A portrait of you |
 | `public/images/portrait-1.jpg` | Work grid | Portrait from your archive |
 | `public/images/portrait-2.jpg` | Work grid | Portrait from your archive |
 | `public/images/landscape-1.jpg` | Work grid | Landscape / environment frame |

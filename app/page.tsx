@@ -22,7 +22,7 @@ export default function Page() {
             className="object-cover animate-hero-zoom"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-black/20"
+            className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/35 to-black/55"
             aria-hidden
           />
           <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-16 pt-32 md:px-8 md:pb-24">
@@ -57,13 +57,13 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="about" className="scroll-mt-24 border-b border-border/80">
+        <section id="about" className="scroll-mt-32 border-b border-border/80">
           <div className="mx-auto grid max-w-6xl gap-12 px-6 py-24 md:grid-cols-12 md:gap-16 md:px-8 md:py-32">
             <FadeIn className="md:col-span-5">
               <div className="relative aspect-[4/5] overflow-hidden bg-muted">
                 <Image
                   src="/images/about.jpg"
-                  alt="Placeholder photographer portrait — replace with your own"
+                  alt="Placeholder still life: a film camera and instant photos on a map — replace with a portrait of you"
                   fill
                   sizes="(max-width: 768px) 100vw, 40vw"
                   className="object-cover"
@@ -86,7 +86,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="work" className="scroll-mt-24 border-b border-border/80">
+        <section id="work" className="scroll-mt-32 border-b border-border/80">
           <div className="mx-auto max-w-6xl px-6 py-24 md:px-8 md:py-32">
             <FadeIn>
               <p className="text-xs tracking-[0.24em] text-muted-foreground uppercase">
@@ -134,7 +134,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="pricing" className="scroll-mt-24 border-b border-border/80">
+        <section id="pricing" className="scroll-mt-32 border-b border-border/80">
           <div className="mx-auto max-w-6xl px-6 py-24 md:px-8 md:py-32">
             <FadeIn className="max-w-2xl">
               <p className="text-xs tracking-[0.24em] text-muted-foreground uppercase">
@@ -201,7 +201,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="contact" className="scroll-mt-24">
+        <section id="contact" className="scroll-mt-32">
           <div className="mx-auto max-w-6xl px-6 py-24 md:px-8 md:py-32">
             <FadeIn className="mx-auto max-w-2xl text-center">
               <p className="text-xs tracking-[0.24em] text-muted-foreground uppercase">

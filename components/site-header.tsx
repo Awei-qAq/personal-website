@@ -1,9 +1,4 @@
-"use client"
-
-import { useEffect, useState } from "react"
-
 import { site } from "@/lib/site"
-import { cn } from "@/lib/utils"
 
 const links = [
   { href: "#about", label: "About" },
@@ -13,60 +8,35 @@ const links = [
 ] as const
 
 export function SiteHeader() {
-  const [scrolled, setScrolled] = useState(false)
-
-  useEffect(() => {
-    function onScroll() {
-      setScrolled(window.scrollY > 24)
-    }
-
-    onScroll()
-    window.addEventListener("scroll", onScroll, { passive: true })
-    return () => window.removeEventListener("scroll", onScroll)
-  }, [])
-
   return (
-    <header
-      className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-colors duration-500",
-        scrolled
-          ? "border-b border-border/70 bg-background/90 backdrop-blur-md"
-          : "bg-transparent"
-      )}
-    >
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6 md:h-20 md:px-8">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-border/70 bg-background/95 text-foreground backdrop-blur-md">
+      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-3 sm:h-16 sm:flex-row sm:items-center sm:justify-between sm:py-0 md:px-8">
         <a
           href="#top"
-          className={cn(
-            "font-heading text-lg tracking-[0.08em] uppercase transition-colors md:text-xl",
-            scrolled ? "text-foreground" : "text-white"
-          )}
+          className="font-heading text-lg tracking-[0.08em] uppercase"
         >
           {site.name}
         </a>
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
+        <nav
+          className="flex flex-wrap items-center gap-x-5 gap-y-2"
+          aria-label="Primary"
+        >
           {links.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className={cn(
-                "text-xs tracking-[0.18em] uppercase transition-opacity hover:opacity-70",
-                scrolled ? "text-foreground/80" : "text-white/85"
-              )}
+              className="text-xs tracking-[0.16em] text-foreground/80 uppercase transition-opacity hover:opacity-70"
             >
               {link.label}
             </a>
           ))}
+          <a
+            href={`mailto:${site.email}`}
+            className="text-xs tracking-[0.16em] text-foreground/80 uppercase transition-opacity hover:opacity-70"
+          >
+            Email
+          </a>
         </nav>
-        <a
-          href={`mailto:${site.email}`}
-          className={cn(
-            "text-xs tracking-[0.16em] uppercase transition-opacity hover:opacity-70 md:hidden",
-            scrolled ? "text-foreground/80" : "text-white/85"
-          )}
-        >
-          Email
-        </a>
       </div>
     </header>
   )
