@@ -6,8 +6,8 @@ Everything listed below is temporary. Swap in your own copy and photographs befo
 
 | Location | Current placeholder | Replace with |
 | --- | --- | --- |
-| `lib/site.ts` → `name` | `Wei Chen` | Your name / studio name |
-| `lib/site.ts` → `email` | `hello@weichen.studio` | Your real email |
+| `lib/site.ts` → `name` | `Alex Rivera` | Your name / studio name |
+| `lib/site.ts` → `email` | `hello@example.com` | Your real email |
 | `lib/site.ts` → `tagline`, `intro`, `about` | Sample biography | Your introduction |
 | `lib/site.ts` → `pricing` | Sample packages & RMB prices | Your packages and rates |
 

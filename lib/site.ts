@@ -1,7 +1,7 @@
 export const site = {
-  name: "Wei Chen",
+  name: "Alex Rivera",
   role: "Photographer",
-  email: "hello@weichen.studio",
+  email: "hello@example.com",
   tagline: "Portraits, places, and the quiet in between.",
   intro:
     "I photograph people and the environments that hold them — natural light, unhurried sessions, images meant to be lived with.",
